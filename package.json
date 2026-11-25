@@ -1,0 +1,30 @@
+{
+  "name": "deepgravity",
+  "version": "1.0.0",
+  "description": "DeepGravity - Extreme AI Token & Quota Optimizer for Google Antigravity and Gemini CLI.",
+  "main": "index.js",
+  "bin": {
+    "deepgravity": "./bin/cli.js",
+    "deepgravity-token-saver": "./bin/cli.js",
+    "dg-saver": "./bin/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Maniredii/Deep-Gravity.git"
+  },
+  "keywords": [
+    "deepgravity",
+    "antigravity",
+    "token-saver",
+    "quota-saver",
+    "gemini",
+    "ai-agent",
+    "context-optimizer",
+    "compact"
+  ],
+  "author": "Mani Reddy",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
